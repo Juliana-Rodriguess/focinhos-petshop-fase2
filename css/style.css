@@ -1,0 +1,264 @@
+/*
+   Cores e fontes da identidade visual:
+   azul    #3D4A81
+   laranja   #B86441
+   roxo    #634083
+   lilás   #A691B5
+   rosa    #ECD3CE
+*/
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #FAF8F5;
+}
+
+/* títulos */
+h1, h2, h3 {
+  font-family: "Gill Sans MT", sans-serif;   /*se não tiver uma fonte, tem a reserva que sempre funciona*/
+  color: #3D4A81;
+  font-size: 25px;
+}
+
+/* cabeçalho com fundo rosa claro, borda e espaço interno */
+header {
+  background-color: #ECD3CE;
+  padding: 30px 40px;
+  border-bottom: 5px solid #A691B5;
+  font-size: 16px;
+}
+
+/* slogan do cabeçalho roxo e um pouco maior */
+header em {
+  color: #634083;
+  font-size: 19px;
+}
+
+/* Endereço, horário e whatsApp em azul */
+header small {
+  color: #3D4A81;
+}
+
+header nav { /*as páginas no cabeçalho ficam no meio*/
+  text-align: center;
+  margin-top: 25px;
+}
+
+/* as barrinhas do menu ficam lilás */
+header nav p {
+  color: #A691B5;
+}
+
+/* os nomes das páginas do menu arredondados */
+header nav a, header nav strong {
+  display: inline-block;    /* fica na mesma linha */
+  padding: 6px 15px;
+  border-radius: 15px;      /* cantos bem redondos */
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;    /* mudança de cor sutil */
+}
+
+/* a página que o usuário está fica destacada */
+header nav strong {
+  background-color: #3D4A81;
+  color: #ECD3CE;
+}
+
+/* se passar o mouse em cima o nome fica azul */
+header nav a:hover {
+  background-color: #3D4A81;
+  color: #ECD3CE;
+  text-decoration: none;        /* sem o sublinhado de link */
+}
+
+/* as páginas com margem nas laterais */
+section {
+  padding: 0 40px;
+}
+
+/* todas as imagens ficam com as bordas arredondadas*/
+img {
+  border-radius: 15px;
+}
+
+/* só a logo não fica arredondada */
+header img {
+  border-radius: 0;
+}
+
+/* links ficam azuis */
+a {
+  color: #3D4A81;
+}
+
+/* se passar o mouse nos links eles mudam a cor aos poucos */
+a:hover {
+  color: #B86441;
+  transition: color 0.3s;
+}
+
+/* os títulos nas categorias da home ficam com um espaçamento para cima*/
+.col-sm-3 h3 {
+  margin-top: 20px;
+}
+
+/* as partes destacadas com marca texto*/
+mark {
+  background-color: #634083;
+  color: #FFFFFF;
+  padding: 3px 6px;
+  border-radius: 5px;
+}
+
+/*efeito nos links do rodapé*/
+footer a:hover {
+  color: #A691B5;
+  transition: color 0.2s;
+}
+
+/* rodapé com fundo azul e texto rosa claro */
+footer {
+  background-color: #3D4A81;
+  color: #ECD3CE;
+  padding: 30px 40px;
+}
+
+footer h2, footer a {
+  color: #ECD3CE;
+}
+
+/*as páginas do footer e os créditos ficam no centro*/
+footer nav {
+  text-align: center;
+}
+
+.creditos {
+  text-align: center;
+}
+
+/* botões de submit */
+.btn-primary {
+  background-color: #3D4A81;
+  border-color: #3D4A81;
+  border-radius: 10px;
+  color:#ECD3CE;
+}
+
+.btn-primary:hover {
+  background-color: #634083;
+  border-color: #634083;
+}
+
+/*largura e margem*/
+#carrossel-destaques {
+  width: 600px;
+  margin: 20px auto;
+}
+
+/* Fotos do carrossel com cantos arredondados */
+.carousel-item img {
+  border-radius: 15px;
+}
+
+.carousel-item {
+  padding: 0 20px;
+}
+
+/* as categorias da home */
+.categoria {
+  display: block;               /* o link vira uma "caixa" que ocupa a coluna inteira */
+  background-color: #ECD3CE;
+  border-radius: 15px;          /* cantos arredondados */
+  padding: 15px;                /* espaço entre a borda e o conteúdo */
+  height: 100%;                 /* ocupa toda a altura*/
+  text-align: center;
+  text-decoration: none;        /* tira o sublinhado do link */
+}
+
+.categoria:hover {
+  transform: scale(1.01);       /*quando passar o mouse em cima, o "quadrado vai crescer um pouco"*/
+  text-decoration: none;
+}
+
+/* Foto do cartão com cantos arredondados */
+.categoria img {
+  border-radius: 10px;
+}
+
+#categorias .col-sm-3 {
+  margin-bottom: 20px;
+}
+
+#por-que {
+  margin-bottom: 40px;      /*para afastar um pouco do footer*/
+}
+
+#acessorios img, #higiene img, #racoes img, #servicos img {
+  margin-bottom: 15px;      /*as imagens com um espaçamento embaixo*/
+}
+
+/* espaço entre os dois produtos */
+#acessorios article, #racoes article, #higiene article {
+  padding: 0 30px;
+}
+
+/* formulário de cadastro */
+#cadastro form {
+  max-width: 700px;     /* largura máxima*/
+  margin: 40px 0;       /*margem só em cima*/
+}
+
+/* cada grupo vira uma caixa com borda lilás */
+fieldset {
+  border: 2px solid #A691B5;
+  border-radius: 15px;
+  padding: 15px 25px;       /*espaçamento de dentro*/
+  margin-bottom: 20px;
+}
+
+fieldset div {
+  margin-bottom: 12px;
+}
+
+/* título do grupo "encaixado" na borda */
+legend {
+  width: auto;
+  padding: 0 10px;
+  font-family: "Gill Sans MT", sans-serif;
+  color: #3D4A81;
+}
+
+/* coloca um espaço entre os radios e checkboxes */
+fieldset label {
+  margin-right: 15px;
+}
+
+/* campos para digitar */
+.campo {
+  display: block;
+  width: 100%;
+  padding: 6px 10px;
+  margin-bottom: 12px;
+  border: 2px solid #A691B5;
+  border-radius: 8px;
+}
+
+/* o campo que o usuário estiver digitando fica lilas */
+.campo:focus {
+  background-color: #A691B5;
+  border-color: #634083;
+}
+
+/* botão de limpar o que foi escrito */
+.btn-secondary {
+  margin-left: 10px;
+  background-color: #ECD3CE;
+  color: #3D4A81;
+  border-radius: 10px;
+  border: 1px solid #A691B5;
+}
+
+.btn-secondary:hover {
+  background-color: #634083;
+  border-color: #634083;
+  color: #ECD3CE;
+}

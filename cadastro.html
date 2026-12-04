@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro e Agendamento | Focinhos</title>
+  <link rel="icon" href="imagens/focinho-favicon.png" type="image/png">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Fonte Montserrat (Google Fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- CABEÇALHO (header) -->
+  <header id="topo">
+    <h1><a href="index.html" title="Voltar para a Home"><img src="imagens/focinhos-logo.png" alt="Focinhos Pet Shop - página inicial" width="280"></a></h1>
+    <p><em>Tudo para o seu pet, com carinho e entrega na sua porta.</em></p>
+    <p><small>
+      Rua das Patinhas, 123 - Porto Alegre/RS
+      | Segunda a sábado, das 8h às 18h30
+      | WhatsApp: (51) 99999-0000 | <span id="status-loja"></span>
+    </small></p>
+
+    <!-- MENU (header) a página atual aparece em negrito -->
+    <nav>
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="acessorios.html">Acessórios</a> |
+        <a href="racoes.html">Rações</a> |
+        <a href="higiene.html">Higiene e Limpeza</a> |
+        <a href="servicos.html">Banho e Tosa</a> |
+        <strong>Cadastro e Agendamento</strong> |
+        <a href="ajuda.html">Ajuda</a>
+      </p>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- FORMULÁRIO -->
+  <!-- method="POST" pros dados irem escondidos -->
+  <section id="cadastro">
+    <h2>Cadastro e Agendamento</h2>
+    <p>Preencha os seus dados e os do seu pet. Os campos com * são obrigatórios.</p>
+
+    <form action="https://formsubmit.co/juliana.rodrigues001@edu.pucrs.br" method="POST">
+
+      <!-- dados do cliente -->
+      <fieldset>
+        <legend>Seus dados</legend>
+
+        <label for="nome">Nome completo *</label>
+        <input class="campo" type="text" id="nome" name="nome" placeholder="Ex.: Juliana Rodrigues" required autofocus>
+
+        <label for="cpf">CPF *</label>
+        <!-- cpf aceita só 11 números -->
+        <input class="campo" type="text" id="cpf" name="cpf" placeholder="Só números" pattern="[0-9]{11}" required>
+
+        <p>Sexo *</p>
+        <!-- radio com o mesmo name (só pode marcar uma opção) -->
+        <div>
+          <input type="radio" id="sexo-f" name="sexo" value="Feminino" required>
+          <label for="sexo-f">Feminino</label>
+          <input type="radio" id="sexo-m" name="sexo" value="Masculino">
+          <label for="sexo-m">Masculino</label>
+          <input type="radio" id="sexo-n" name="sexo" value="Prefiro não informar">
+          <label for="sexo-n">Prefiro não informar</label>
+        </div>
+
+        <label for="telefone">Celular / WhatsApp *</label>
+        <input class="campo" type="tel" id="telefone" name="telefone" placeholder="(51) 99999-0000" required>
+
+        <label for="email">E-mail *</label>
+        <input class="campo" type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+      </fieldset>
+
+      <!-- endereço para tele-busca -->
+      <fieldset>
+        <legend>Endereço</legend>
+
+        <label for="rua">Rua *</label>
+        <input class="campo" type="text" id="rua" name="rua" placeholder="Ex.: Rua das Patinhas" required>
+
+        <label for="numero">Número *</label>
+        <input class="campo" type="number" id="numero" name="numero" min="1" required>
+
+        <label for="complemento">Complemento</label>
+        <input class="campo" type="text" id="complemento" name="complemento" placeholder="Apto, bloco (opcional)">
+
+        <label for="bairro">Bairro *</label>
+        <input class="campo" type="text" id="bairro" name="bairro" required>
+
+        <label for="cidade">Cidade *</label>
+        <input class="campo" type="text" id="cidade" name="cidade" value="Porto Alegre" required>
+      </fieldset>
+
+      <!-- dados do pet -->
+      <fieldset>
+        <legend>Dados do pet</legend>
+
+        <label for="pet-nome">Nome do pet *</label>
+        <input class="campo" type="text" id="pet-nome" name="pet_nome" placeholder="Ex.: Kitty" required>
+
+        <label for="pet-especie">Espécie *</label>
+        <!-- select com lista de opções -->
+        <select class="campo" id="pet-especie" name="pet_especie" required>
+          <option value="">Escolha...</option>
+          <option value="Cachorro">Cachorro</option>
+          <option value="Gato">Gato</option>
+        </select>
+
+        <label for="pet-raca">Raça *</label>
+        <input class="campo" type="text" id="pet-raca" name="pet_raca" placeholder="Ex.: Pug ou SRD (vira-lata)" required>
+
+        <label for="pet-idade">Idade (anos) *</label>
+        <input class="campo" type="number" id="pet-idade" name="pet_idade" min="0" max="30" required>
+
+        <p>Porte *</p>
+        <input type="radio" id="porte-p" name="pet_porte" value="Pequeno (até 10 kg)" required>
+        <label for="porte-p">Pequeno (até 10 kg)</label>
+        <input type="radio" id="porte-m" name="pet_porte" value="Médio">
+        <label for="porte-m">Médio</label>
+        <input type="radio" id="porte-g" name="pet_porte" value="Grande">
+        <label for="porte-g">Grande</label>
+      </fieldset>
+
+      <!-- agendamento -->
+      <fieldset>
+        <legend>Agendamento</legend>
+
+        <p>Serviço *</p>
+        <!-- checkbox para poder marcar duas opções -->
+        <input type="checkbox" id="servico-banho" name="servico" value="Banho">
+        <label for="servico-banho">Banho (R$ 50,00)</label>
+        <input type="checkbox" id="servico-tosa" name="servico" value="Tosa">
+        <label for="servico-tosa">Tosa (R$ 60,00)</label>
+        <p><small>Escolhendo os dois, você ganha a promoção de banho e tosa por R$ 95,00.</small></p>
+
+        <p>Como o pet vai chegar até a loja? *</p>
+        <!-- radio (marca só 1 opção) -->
+        <div>
+          <input type="radio" id="metodo-busca" name="metodo" value="Tele-busca" required>
+          <label for="metodo-busca">Tele-busca: a gente busca e leva de volta (+ R$ 15,00)</label>
+          <br>
+          <input type="radio" id="metodo-loja" name="metodo" value="Entrega na loja">
+          <label for="metodo-loja">Eu levo o pet até a loja</label>
+        </div>
+
+        <label for="data-hora">Dia e horário *</label>
+        <!-- calendário com data e hora -->
+        <input class="campo" type="datetime-local" id="data-hora" name="data_hora" required>
+        <p><small>Atendemos de segunda a sábado, das 8h às 18h30.</small></p>
+
+        <!-- botão que confere o agendamento e calcula o valor (tem a função no js) -->
+        <button type="button" class="btn btn-primary" onclick="conferirAgendamento()">Conferir agendamento</button>
+        <!-- aqui a função do js escreve o resultado -->
+        <p id="resultado-agendamento"></p>
+
+        <label for="observacoes">Observações</label>
+        <!-- caixa para texto -->
+        <textarea class="campo" id="observacoes" name="observacoes" rows="3" cols="40" placeholder="Ex.: meu pet tem alergia a perfume"></textarea>
+      </fieldset>
+
+      <!-- submit envia e reset limpa -->
+      <input type="submit" value="Enviar cadastro" class="btn btn-primary">
+      <input type="reset" value="Limpar" class="btn btn-secondary">
+    </form>
+  </section>
+
+  <hr>
+
+  <!-- RODAPÉ (footer) -->
+  <footer>
+    <nav>
+      <p>
+        <a href="index.html">Home</a> |
+        <a href="acessorios.html">Acessórios</a> |
+        <a href="racoes.html">Rações</a> |
+        <a href="higiene.html">Higiene e Limpeza</a> |
+        <a href="servicos.html">Banho e Tosa</a> |
+        <strong>Cadastro e Agendamento</strong> |
+        <a href="ajuda.html">Ajuda</a>
+      </p>
+    </nav>
+
+    <h2>Fale com a gente</h2>
+    <address>
+      <strong>Focinhos Pet Shop</strong><br>
+      Rua das Patinhas, 123 - Bairro Jardim - Porto Alegre/RS<br>
+      WhatsApp: (51) 99999-0000<br>
+      E-mail: <a href="mailto:contato@focinhospetshop.com.br?subject=Contato pelo site" title="Abre o seu programa de e-mail">contato@focinhospetshop.com.br</a>
+    </address>
+
+    <p><a href="#topo">Voltar ao topo da página</a></p>
+
+    <p class="creditos"><small>
+      &copy; 2026 Focinhos Pet Shop. Loja criada como projeto da disciplina Fundamentos de Sistemas Web -
+      Pontifícia Universidade Católica do Rio Grande do Sul - PUCRS Online.<br>
+      Desenvolvido por <strong>Juliana de Lima Rodrigues</strong>.<br>
+      As fotos são de vários sites da internet e estão aqui só para ilustrar o projeto.
+    </small></p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.3/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+    
+</body>
+</html>

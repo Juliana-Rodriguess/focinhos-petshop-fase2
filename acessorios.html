@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Acessórios | Focinhos</title>
+  <link rel="icon" href="imagens/focinho-favicon.png" type="image/png">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Fonte Montserrat (do Google Fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <!-- CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- CABEÇALHO (header) -->
+  <header id="topo">
+    <h1><a href="index.html" title="Voltar para a Home"><img src="imagens/focinhos-logo.png" alt="Focinhos Pet Shop - página inicial" width="280"></a></h1>
+    <p><em>Tudo para o seu pet, com carinho e entrega na sua porta.</em></p>
+    <p><small>
+      Rua das Patinhas, 123 - Porto Alegre/RS
+      | Segunda a sábado, das 8h às 18h30
+      | WhatsApp: (51) 99999-0000 | <span id="status-loja"></span>
+    </small></p>
+
+    <!-- MENU (header) a página atual aparece em negrito -->
+    <nav>
+      <p>
+        <a href="index.html">Home</a> |
+        <strong>Acessórios</strong> |
+        <a href="racoes.html">Rações</a> |
+        <a href="higiene.html">Higiene e Limpeza</a> |
+        <a href="servicos.html">Banho e Tosa</a> |
+        <a href="cadastro.html">Cadastro e Agendamento</a> |
+        <a href="ajuda.html">Ajuda</a>
+      </p>
+    </nav>
+  </header>
+
+  <hr>
+
+  <section id="acessorios">
+    <h2>Acessórios</h2>
+    <p>Roupas, camas e brinquedos para deixar o seu pet mais confortável e divertido.</p>
+    <p><small>Nesta página: <a href="#moletom">Moletom com capuz</a> | <a href="#cama-redonda">Cama redonda macia</a></small></p>
+
+    <!-- cada produto ocupa metade da linha (fica 2, um do lado do outro) -->
+    <div class="row">
+      <article id="moletom" class="col-sm-6">
+        <h3>Moletom com capuz para cães</h3>
+        <img src="imagens/acessorio-moletom.jpg" alt="Cachorro vestindo um moletom com capuz" title="Moletom com capuz para cães" width="250">
+        <p>Moletom quentinho de algodão com capuz, ideal para os dias frios do inverno gaúcho. Fácil de vestir e lavar.</p>
+        <ul>
+          <li><strong>Tamanhos:</strong> P, M e G</li>
+          <li><strong>Cores:</strong> amarelo e azul</li>
+          <li><strong>Material:</strong> algodão com forro de flanela</li>
+        </ul>
+        <p><strong>Preço: R$ 59,90</strong><br>
+        <small>ou 2x de R$ 29,95 sem juros</small></p>
+        <p><a href="mailto:contato@focinhospetshop.com.br?subject=Pedido: Moletom com capuz para cães&body=Olá! Quero comprar: Moletom com capuz para cães (R$ 59,90). Quantidade: 1. Meu nome: . Meu endereço: ." title="Abre um e-mail com o pedido já escrito">Pedir pelo e-mail</a></p>
+      </article>
+    
+      <article id="cama-redonda" class="col-sm-6">
+        <h3>Cama redonda macia</h3>
+        <p><mark>Novidade</mark></p>
+        <img src="imagens/acessorio-cama.jpg" alt="Gato dormindo em uma cama redonda e macia" title="Cama redonda macia" width="250">
+        <p>Cama redonda com borda alta e enchimento macio. Serve para cães pequenos e gatos.</p>
+        <ul>
+          <li><strong>Tamanho:</strong> 50 cm de diâmetro</li>
+          <li><strong>Capa removível</strong> e lavável na máquina</li>
+          <li><strong>Base antiderrapante</strong></li>
+        </ul>
+        <p><strong>Preço: R$ 69,90</strong><br>
+        <small>ou 3x de R$ 23,30 sem juros</small></p>
+        <p><a href="mailto:contato@focinhospetshop.com.br?subject=Pedido: Cama redonda macia&body=Olá! Quero comprar: Cama redonda macia (R$ 69,90). Quantidade: 1. Meu nome: . Meu endereço: ." title="Abre um e-mail com o pedido já escrito">Pedir pelo e-mail</a></p>
+      </article>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- RODAPÉ (footer) -->
+  <footer>
+    <nav>
+      <p>
+        <a href="index.html">Home</a> |
+        <strong>Acessórios</strong> |
+        <a href="racoes.html">Rações</a> |
+        <a href="higiene.html">Higiene e Limpeza</a> |
+        <a href="servicos.html">Banho e Tosa</a> |
+        <a href="cadastro.html">Cadastro e Agendamento</a> |
+        <a href="ajuda.html">Ajuda</a>
+      </p>
+    </nav>
+
+    <h2>Fale com a gente</h2>
+    <address>
+      <strong>Focinhos Pet Shop</strong><br>
+      Rua das Patinhas, 123 - Bairro Jardim - Porto Alegre/RS<br>
+      WhatsApp: (51) 99999-0000<br>
+      E-mail: <a href="mailto:contato@focinhospetshop.com.br?subject=Contato pelo site" title="Abre o seu programa de e-mail">contato@focinhospetshop.com.br</a>
+    </address>
+
+    <p><a href="#topo">Voltar ao topo da página</a></p>
+
+    <p class="creditos"><small>
+      &copy; 2026 Focinhos Pet Shop. Loja criada como projeto da disciplina Fundamentos de Sistemas Web -
+      Pontifícia Universidade Católica do Rio Grande do Sul - PUCRS Online.<br>
+      Desenvolvido por <strong>Juliana de Lima Rodrigues</strong>.<br>
+      As fotos são de vários sites da internet e estão aqui só para ilustrar o projeto.
+    </small></p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.3/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>
