@@ -4,7 +4,7 @@ Site de um pet shop, feito no Projeto da Disciplina Fundamentos de Sistemas Web 
 A Fase 1 foi feita só com HTML5. Na Fase 2 o site ganhou CSS, Bootstrap e JavaScript,
 um formulário de cadastro e agendamento, e melhorias na acessibilidade.
 
-Site publicado (GitHub Pages):
+Site publicado (GitHub Pages): https://juliana-rodriguess.github.io/focinhos-petshop-fase2/
 
 ## Páginas
 
