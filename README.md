@@ -37,6 +37,32 @@ Site publicado (GitHub Pages): https://juliana-rodriguess.github.io/focinhos-pet
 - Acessibilidade: texto alternativo em todas as imagens, rótulo em todos os campos, idioma
   pt-BR, bom contraste de cores e navegação completa pelo teclado.
 
+## Ajustes
+
+- lang="pt-BR" em todas as páginas para ter acessibilidade
+- bootstrap em todas as páginas
+- nova página de cadastro.html com formulário do cliente e do pet
+- agendamento: banho e/ou tosa, tele-busca ou entrega na loja, calendário com data e hora
+- os arquivos estão separados e organizados: HTML, css/style.css e js/script.js
+- identidade visual aplicada: logo no cabeçalho e cores da marca
+- favicon com a logo secundária
+- botões com a cor da marca
+- carrossel de fotos na home (bootstrap), com links para as páginas de cada produto/serviço
+- troquei as fotos de banho e tosa, rações e acessórios por outras com mais qualidade
+- categorias da home uma do lado da outras (bootstrap), com foto e hover
+- formulário estilizado com css: grupos em caixas com borda, um campo por linha, destaque no campo que estiver digitando
+- javaScript: botão de "conferir agendamento" valida/confere serviço, dia e horário e calcula o valor total
+- javaScript: aviso "Aberto agora / Fechado" com relógio no cabeçalho, atualizado a cada segundo (setInterval)
+- acessibilidade: alt em todas as imagens, label em todos os campos do formulário, idioma pt-BR, contraste das cores e navegação completa só pelo tab
+- na página de banho e tosa: os antigos 6 links de agendamento por e-mail viraram 3 botões de agendar que levam pro formulário
+- página de ajuda atualizada: nova página de cadastro, carrossel, as categorias, aviso de aberto/fechado, como agendar e as funções de acessibilidade
+- README atualizado com as páginas, pastas e funções da fase 2
+- cabeçalho estilizado: linha lilás embaixo, slogan e informações nas cores da marca, menu centralizado arredondado
+- rodapé: menu e créditos centralizados
+- fontes: montserrat (Google Fonts) nos textos e Gill Sans MT nos títulos
+- produtos de acessórios, rações e higiene lado a lado (bootstrap)
+- formulário: rádios agrupados em blocos, cada campo começa em uma linha nova
+
 ## Desenvolvido por
 
 Juliana de Lima Rodrigues.
